@@ -26,8 +26,7 @@ THEME_PATH="$GRUB_PATH/themes"
 
 # making the path and copying files
 mkdir -p "$THEME_PATH"
-cp -ru ./bsol/ $THEME_PATH
-if [ $? -eq 0 ]; then
+if cp -Ru ./bsol/ "$THEME_PATH"; then
     echo "sucessfully copied files to: $THEME_PATH"
 else
     echo "Failed to copy files to: $THEME_PATH"
